@@ -3,7 +3,7 @@
 // and the cast. update(id, f, camera) poses everything for shot `id` at frame f (pure function of id + f).
 import * as THREE from "three";
 import { GLTFLoader } from "three/examples/jsm/loaders/GLTFLoader.js";
-import { staticFile } from "remotion";
+import { staticFile, getInputProps } from "remotion";
 import { Batch, Strand, boxGeo, V, lam, buildTown, flagTex, Kit, Ray, kitClone } from "./build";
 import { beam, bed, rep, ctex, planksHD, beamHD, stoneHD, cobbleHD, grassHD, chainHD, waterNear, waterFar, cloudHD } from "./paint";
 import { Pen, fxSign } from "./toon";
@@ -326,7 +326,7 @@ export class World {
       this.fgs.push({ o, a: fg.a, b: fg.b }); R.add(o);
     }
     // ---- the hero: the Eiffel Tower on the far bank ----
-    buildEiffelTower(R, new THREE.Vector3(0, D0, 212), 140);
+    if ((getInputProps() as { tower?: boolean }).tower !== false) buildEiffelTower(R, new THREE.Vector3(0, D0, 212), 140);
   }
 
   /** camera-relative sun, frozen per shot: the shot's mean view direction turned by az toward screen right, lifted by el */
