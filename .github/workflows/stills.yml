@@ -40,7 +40,7 @@ jobs:
         run: |
           set -e
           mkdir -p out
-          node scripts/eiffel-stills.mjs "${{ inputs.comp }}" "out/f-" "${{ inputs.frames }}" "${{ inputs.scale }}" "${{ inputs.props }}"
+          node scripts/eiffel-stills.mjs "${{ inputs.comp }}" "out/f-" "${{ inputs.frames }}" "${{ inputs.scale }}" '${{ inputs.props }}'
       - name: Upload stills
         uses: actions/upload-artifact@v4
         with:
