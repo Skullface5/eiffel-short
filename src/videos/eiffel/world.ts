@@ -87,6 +87,8 @@ const sightLines = (): Ray[] => {
 
 type Mats = Record<string, THREE.Material>;
 
+import { buildEiffelTower } from "./tower";
+
 export class World {
   root = new THREE.Group();
   private pool = new Pool();
@@ -323,6 +325,8 @@ export class World {
       o.position.set(...fg.pos); o.rotation.y = fg.yaw ?? 0; o.visible = false;
       this.fgs.push({ o, a: fg.a, b: fg.b }); R.add(o);
     }
+    // ---- the hero: the Eiffel Tower on the far bank ----
+    buildEiffelTower(R, new THREE.Vector3(0, D0, 212), 140);
   }
 
   /** camera-relative sun, frozen per shot: the shot's mean view direction turned by az toward screen right, lifted by el */

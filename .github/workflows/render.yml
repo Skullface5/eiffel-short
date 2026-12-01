@@ -1,0 +1,113 @@
+name: Render Eiffel short (20-way parallel)
+
+# Renders the episode as 20 parallel chunks on GitHub runners, then stitches + muxes
+# the narration. The laptop never renders video. Live progress is pushed to ntfy
+# (subscribe: https://ntfy.sh/eiffel-r9x4k2) and also written to progress-NN.json.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  TOTAL_FRAMES: 2789
+  CHUNKS: 20
+  COMP: EiffelShort
+  NTFY: https://ntfy.sh/eiffel-r9x4k2
+
+jobs:
+  chunks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        index: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install deps
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Ensure Chrome
+        run: npx remotion browser ensure
+      - name: Render chunk
+        run: |
+          ID=$(printf '%02d' "${{ matrix.index }}")
+          START=$(( (${{ matrix.index }} - 1) * TOTAL_FRAMES / CHUNKS ))
+          END=$(( ${{ matrix.index }} * TOTAL_FRAMES / CHUNKS - 1 ))
+          curl -s -d "chunk $ID started (frames $START-$END)" "$NTFY" >/dev/null || true
+          echo "chunk $ID: frames $START-$END" | tee -a "$GITHUB_STEP_SUMMARY"
+          T0=$(date +%s)
+          npx remotion render src/index.ts "$COMP" "out/part-$ID.mp4" \
+            --frames="$START-$END" --codec h264 --crf 16 \
+            --gl=swangle --concurrency 2 --log=error --timeout=120000
+          SECS=$(( $(date +%s) - T0 ))
+          printf '{"chunk":%d,"start":%d,"end":%d,"done":true,"secs":%d}\n' \
+            "${{ matrix.index }}" "$START" "$END" "$SECS" > "progress-$ID.json"
+          curl -s -d "chunk $ID done in ${SECS}s" "$NTFY" >/dev/null || true
+      - name: Upload chunk
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.index >= 10 && matrix.index || format('0{0}', matrix.index) }}
+          path: |
+            out/part-*.mp4
+            progress-*.json
+          if-no-files-found: error
+          retention-days: 7
+
+  assemble:
+    needs: chunks
+    if: ${{ always() && needs.chunks.result != 'cancelled' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: ffmpeg
+        run: |
+          npm install --no-audit --no-fund ffmpeg-static ffprobe-static
+          echo "FF=$(node -p "require('ffmpeg-static')")" >> "$GITHUB_ENV"
+          echo "FP=$(node -p "require('ffprobe-static').path")" >> "$GITHUB_ENV"
+      - name: Download chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: parts
+          merge-multiple: true
+      - name: Check every chunk arrived
+        run: |
+          N=$(ls parts/out/part-*.mp4 2>/dev/null | wc -l)
+          echo "chunks received: $N of $CHUNKS"
+          curl -s -d "assemble: $N/$CHUNKS chunks arrived" "$NTFY" >/dev/null || true
+          if [ "$N" != "$CHUNKS" ]; then echo "::error::missing chunks ($N/$CHUNKS)"; ls -la parts/out 2>/dev/null; exit 1; fi
+      - name: Concat and mux the narration
+        run: |
+          set -e
+          : > concat.txt
+          for n in $(seq -w 1 20); do echo "file 'parts/out/part-$n.mp4'" >> concat.txt; done
+          "$FF" -y -f concat -safe 0 -i concat.txt -c:v libx264 -crf 16 -preset veryfast -pix_fmt yuv420p silent.mp4
+          # guard: refuse to mux if narration and video lengths disagree by more than 0.30 s
+          ADUR=$("$FP" -v error -show_entries format=duration -of csv=p=0 voice/voice.mp3)
+          awk -v a="$ADUR" -v n="$TOTAL_FRAMES" 'BEGIN{ d=n/30; diff=(a-d<0)?(d-a):(a-d);
+            if (diff>0.30){ printf "ERROR: narration %.3fs vs video %.3fs\n", a, d; exit 1 }
+            printf "narration %.3fs matches video %.3fs\n", a, d }'
+          "$FF" -y -i silent.mp4 -i voice/voice.mp3 -map 0:v:0 -map 1:a:0 \
+            -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart final.mp4
+          "$FP" -v error -select_streams v:0 -count_frames \
+            -show_entries stream=nb_read_frames,width,height,r_frame_rate -of default=nw=1 final.mp4
+          curl -s -d "FINAL assembled" "$NTFY" >/dev/null || true
+      - name: Upload final
+        uses: actions/upload-artifact@v4
+        with:
+          name: eiffel-short-final
+          path: final.mp4
+          if-no-files-found: error
+          retention-days: 30

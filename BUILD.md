@@ -67,15 +67,31 @@ noInkFallback(world.root);
   20 concurrent jobs on this public repo, ntfy ping per chunk for live progress.
 - Progress: ntfy topic + a local `progress` helper polling `gh run`.
 
+## Project (updated 12-02)
+Base = **~/Projects/eiffel-short** (cloned from ~/angers-short, which is the proven working copy of this
+skill: R3F 9.8.2 / three 0.187 / remotion 4.0.548, and it already rendered a full `final.mp4`).
+cartoon-short-test is the WRONG environment (R3F 8) — do not build there.
+- Composition `EiffelShort`, folder `src/videos/eiffel/`, `TOTAL = 2789`.
+- voice/voice.mp3 (the user's take), voice/voice.wav, voice/words.json, voice/sentence_times.json.
+- `src/videos/eiffel/tower.ts` = `buildEiffelTower(parent, base, H, face)` — wired into world.ts at
+  `(0, D0, 212), H 140`. Not yet seen rendered.
+- `.github/workflows/render.yml` = 20-way chunk + assemble + mux + ntfy pings (topic `eiffel-r9x4k2`).
+- `progress.sh [--watch]` = 1-minute status line.
+- `scripts/eiffel-stills.mjs` = Linux still renderer (`node scripts/eiffel-stills.mjs EiffelShort out/x_ 300 0.5`).
+- npm deps installing in the background in eiffel-short (needed for local stills).
+
 ## State
 - [x] VO + words.json + sentence bounds
-- [x] template copied to src/videos/eiffel/
-- [ ] world: Eiffel Tower + Paris sets
-- [ ] story.ts beats/cams
-- [ ] cast.ts roles
-- [ ] Root.tsx composition `EiffelShort`
-- [ ] stills -> look iterate
-- [ ] Actions chunked render -> final mp4
+- [x] project base + deps + composition + pipeline
+- [x] Eiffel Tower mesh
+- [ ] **NEXT: rewrite `story.ts` for the 23 beats** (SHOTS/XFADE/FLASH_AT/CAMS/KICKS/DOF/FOREGROUND)
+- [ ] **NEXT: rewrite `world.ts` update() + the sets** (plaza+tower, hotel, car park, police) — the
+      current update() is bridge physics (deck bounce/snap/drop) and must be replaced
+- [ ] **NEXT: `cast.ts` roles** (Lustig, dealers, Poisson, official, painters, modern pair)
+- [ ] stills -> look iterate (local, once deps land)
+- [ ] push to Skullface5/eiffel-short -> Actions chunked render -> final mp4
 
 ## Log
-- 12-02 00:0x — scaffold + timings done; starting the world (tower + Paris sets).
+- 12-02 00:0x — found ~/angers-short (proven copy of the skill), cloned to eiffel-short, wired comp +
+  VO + words, added tower.ts, wrote the Actions workflow + progress.sh, started npm ci.
+
