@@ -50,7 +50,8 @@ jobs:
           for f in "${F[@]}"; do
             echo "frame $f"
             npx remotion render src/index.ts "${{ inputs.comp }}" "out/s-$f.mp4" \
-              --frames="$f-$((f+1))" --codec h264 --crf 20 --gl=swangle --log=verbose "${EXTRA[@]}"
+              --frames="$f-$((f+1))" --codec h264 --crf 20 --scale=${{ inputs.scale }} \
+              --timeout=300000 --gl=swangle --log=error "${EXTRA[@]}"
             "$FF" -y -v error -i "out/s-$f.mp4" -frames:v 1 -vf "scale=540:-1" "out/f-$f.jpg"
             rm -f "out/s-$f.mp4"
           done
