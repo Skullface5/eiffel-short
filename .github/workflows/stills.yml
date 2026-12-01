@@ -15,6 +15,9 @@ on:
       comp:
         description: 'Composition id'
         default: 'EiffelShort'
+      props:
+        description: 'Extra JSON props (e.g. {"post":{"ink":false}})'
+        default: ''
 
 permissions:
   contents: read
@@ -34,13 +37,17 @@ jobs:
       - name: Ensure Chrome
         run: npx remotion browser ensure
       - name: Render stills
+        env:
+          PROPS: ${{ inputs.props }}
         run: |
           mkdir -p out
           IFS=',' read -ra F <<< "${{ inputs.frames }}"
+          EXTRA=()
+          if [ -n "$PROPS" ]; then EXTRA=(--props="$PROPS"); fi
           for f in "${F[@]}"; do
             echo "frame $f"
             npx remotion still src/index.ts "${{ inputs.comp }}" "out/f-$f.jpg" \
-              --frame="$f" --scale=${{ inputs.scale }} --gl=swangle --log=error --overwrite
+              --frame="$f" --scale=${{ inputs.scale }} --gl=swangle --log=error --overwrite "${EXTRA[@]}"
           done
       - name: Upload stills
         uses: actions/upload-artifact@v4
