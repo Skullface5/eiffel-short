@@ -1,0 +1,1377 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.21
+ },
+ {
+  "word": "1925",
+  "start": 0.21,
+  "end": 0.631
+ },
+ {
+  "word": "a",
+  "start": 0.631,
+  "end": 0.736
+ },
+ {
+  "word": "con",
+  "start": 0.736,
+  "end": 1.051
+ },
+ {
+  "word": "man",
+  "start": 1.051,
+  "end": 1.367
+ },
+ {
+  "word": "sold",
+  "start": 1.367,
+  "end": 1.787
+ },
+ {
+  "word": "the",
+  "start": 1.787,
+  "end": 2.103
+ },
+ {
+  "word": "Eiffel",
+  "start": 2.103,
+  "end": 2.733
+ },
+ {
+  "word": "Tower",
+  "start": 2.733,
+  "end": 3.259
+ },
+ {
+  "word": "for",
+  "start": 3.259,
+  "end": 3.574
+ },
+ {
+  "word": "scrap",
+  "start": 3.574,
+  "end": 4.1
+ },
+ {
+  "word": "Six",
+  "start": 4.1,
+  "end": 4.361
+ },
+ {
+  "word": "months",
+  "start": 4.361,
+  "end": 4.882
+ },
+ {
+  "word": "later",
+  "start": 4.882,
+  "end": 5.316
+ },
+ {
+  "word": "he",
+  "start": 5.316,
+  "end": 5.489
+ },
+ {
+  "word": "came",
+  "start": 5.489,
+  "end": 5.837
+ },
+ {
+  "word": "back",
+  "start": 5.837,
+  "end": 6.184
+ },
+ {
+  "word": "and",
+  "start": 6.184,
+  "end": 6.445
+ },
+ {
+  "word": "sold",
+  "start": 6.445,
+  "end": 6.792
+ },
+ {
+  "word": "it",
+  "start": 6.792,
+  "end": 6.966
+ },
+ {
+  "word": "again",
+  "start": 6.966,
+  "end": 7.4
+ },
+ {
+  "word": "He",
+  "start": 7.4,
+  "end": 7.667
+ },
+ {
+  "word": "owned",
+  "start": 7.667,
+  "end": 8.333
+ },
+ {
+  "word": "none",
+  "start": 8.333,
+  "end": 8.867
+ },
+ {
+  "word": "of",
+  "start": 8.867,
+  "end": 9.133
+ },
+ {
+  "word": "it",
+  "start": 9.133,
+  "end": 9.4
+ },
+ {
+  "word": "Paris",
+  "start": 9.8,
+  "end": 10.4
+ },
+ {
+  "word": "The",
+  "start": 10.4,
+  "end": 10.657
+ },
+ {
+  "word": "tower",
+  "start": 10.657,
+  "end": 11.086
+ },
+ {
+  "word": "was",
+  "start": 11.086,
+  "end": 11.343
+ },
+ {
+  "word": "thirty",
+  "start": 11.343,
+  "end": 11.857
+ },
+ {
+  "word": "six",
+  "start": 11.857,
+  "end": 12.114
+ },
+ {
+  "word": "years",
+  "start": 12.114,
+  "end": 12.543
+ },
+ {
+  "word": "old",
+  "start": 12.543,
+  "end": 12.8
+ },
+ {
+  "word": "rusting",
+  "start": 12.8,
+  "end": 13.4
+ },
+ {
+  "word": "expensive",
+  "start": 13.4,
+  "end": 14.171
+ },
+ {
+  "word": "to",
+  "start": 14.171,
+  "end": 14.343
+ },
+ {
+  "word": "repaint",
+  "start": 14.343,
+  "end": 14.943
+ },
+ {
+  "word": "and",
+  "start": 14.943,
+  "end": 15.2
+ },
+ {
+  "word": "almost",
+  "start": 15.2,
+  "end": 15.714
+ },
+ {
+  "word": "nobody",
+  "start": 15.714,
+  "end": 16.229
+ },
+ {
+  "word": "remembered",
+  "start": 16.229,
+  "end": 17.086
+ },
+ {
+  "word": "only",
+  "start": 17.086,
+  "end": 17.429
+ },
+ {
+  "word": "ever",
+  "start": 17.429,
+  "end": 17.771
+ },
+ {
+  "word": "meant",
+  "start": 17.771,
+  "end": 18.2
+ },
+ {
+  "word": "to",
+  "start": 18.2,
+  "end": 18.371
+ },
+ {
+  "word": "stand",
+  "start": 18.371,
+  "end": 18.8
+ },
+ {
+  "word": "for",
+  "start": 18.8,
+  "end": 19.057
+ },
+ {
+  "word": "twenty",
+  "start": 19.057,
+  "end": 19.571
+ },
+ {
+  "word": "years",
+  "start": 19.571,
+  "end": 20.0
+ },
+ {
+  "word": "Victor",
+  "start": 20.0,
+  "end": 20.373
+ },
+ {
+  "word": "Lustig",
+  "start": 20.373,
+  "end": 20.746
+ },
+ {
+  "word": "printed",
+  "start": 20.746,
+  "end": 21.181
+ },
+ {
+  "word": "fake",
+  "start": 21.181,
+  "end": 21.43
+ },
+ {
+  "word": "government",
+  "start": 21.43,
+  "end": 22.051
+ },
+ {
+  "word": "letterhead",
+  "start": 22.051,
+  "end": 22.673
+ },
+ {
+  "word": "and",
+  "start": 22.673,
+  "end": 22.859
+ },
+ {
+  "word": "signed",
+  "start": 22.859,
+  "end": 23.232
+ },
+ {
+  "word": "himself",
+  "start": 23.232,
+  "end": 23.668
+ },
+ {
+  "word": "a",
+  "start": 23.668,
+  "end": 23.73
+ },
+ {
+  "word": "postal",
+  "start": 23.73,
+  "end": 24.103
+ },
+ {
+  "word": "director",
+  "start": 24.103,
+  "end": 24.6
+ },
+ {
+  "word": "He",
+  "start": 24.6,
+  "end": 24.759
+ },
+ {
+  "word": "invited",
+  "start": 24.759,
+  "end": 25.314
+ },
+ {
+  "word": "the",
+  "start": 25.314,
+  "end": 25.552
+ },
+ {
+  "word": "city's",
+  "start": 25.552,
+  "end": 26.028
+ },
+ {
+  "word": "biggest",
+  "start": 26.028,
+  "end": 26.584
+ },
+ {
+  "word": "scrap",
+  "start": 26.584,
+  "end": 26.98
+ },
+ {
+  "word": "dealers",
+  "start": 26.98,
+  "end": 27.536
+ },
+ {
+  "word": "to",
+  "start": 27.536,
+  "end": 27.695
+ },
+ {
+  "word": "a",
+  "start": 27.695,
+  "end": 27.774
+ },
+ {
+  "word": "palace",
+  "start": 27.774,
+  "end": 28.25
+ },
+ {
+  "word": "hotel",
+  "start": 28.25,
+  "end": 28.647
+ },
+ {
+  "word": "and",
+  "start": 28.647,
+  "end": 28.885
+ },
+ {
+  "word": "gave",
+  "start": 28.885,
+  "end": 29.202
+ },
+ {
+  "word": "them",
+  "start": 29.202,
+  "end": 29.52
+ },
+ {
+  "word": "a",
+  "start": 29.52,
+  "end": 29.599
+ },
+ {
+  "word": "secret",
+  "start": 29.599,
+  "end": 30.075
+ },
+ {
+  "word": "the",
+  "start": 30.075,
+  "end": 30.313
+ },
+ {
+  "word": "tower",
+  "start": 30.313,
+  "end": 30.71
+ },
+ {
+  "word": "was",
+  "start": 30.71,
+  "end": 30.948
+ },
+ {
+  "word": "to",
+  "start": 30.948,
+  "end": 31.107
+ },
+ {
+  "word": "be",
+  "start": 31.107,
+  "end": 31.265
+ },
+ {
+  "word": "torn",
+  "start": 31.265,
+  "end": 31.583
+ },
+ {
+  "word": "down",
+  "start": 31.583,
+  "end": 31.9
+ },
+ {
+  "word": "Seven",
+  "start": 31.9,
+  "end": 32.4
+ },
+ {
+  "word": "thousand",
+  "start": 32.4,
+  "end": 33.2
+ },
+ {
+  "word": "tons",
+  "start": 33.2,
+  "end": 33.6
+ },
+ {
+  "word": "of",
+  "start": 33.6,
+  "end": 33.8
+ },
+ {
+  "word": "iron",
+  "start": 33.8,
+  "end": 34.2
+ },
+ {
+  "word": "Highest",
+  "start": 34.2,
+  "end": 34.685
+ },
+ {
+  "word": "bidder",
+  "start": 34.685,
+  "end": 35.1
+ },
+ {
+  "word": "Tell",
+  "start": 35.1,
+  "end": 35.811
+ },
+ {
+  "word": "no",
+  "start": 35.811,
+  "end": 36.167
+ },
+ {
+  "word": "one",
+  "start": 36.167,
+  "end": 36.7
+ },
+ {
+  "word": "Then",
+  "start": 36.7,
+  "end": 36.976
+ },
+ {
+  "word": "he",
+  "start": 36.976,
+  "end": 37.114
+ },
+ {
+  "word": "walked",
+  "start": 37.114,
+  "end": 37.528
+ },
+ {
+  "word": "them",
+  "start": 37.528,
+  "end": 37.803
+ },
+ {
+  "word": "up",
+  "start": 37.803,
+  "end": 37.941
+ },
+ {
+  "word": "the",
+  "start": 37.941,
+  "end": 38.148
+ },
+ {
+  "word": "tower",
+  "start": 38.148,
+  "end": 38.493
+ },
+ {
+  "word": "the",
+  "start": 38.493,
+  "end": 38.7
+ },
+ {
+  "word": "painters",
+  "start": 38.7,
+  "end": 39.252
+ },
+ {
+  "word": "were",
+  "start": 39.252,
+  "end": 39.528
+ },
+ {
+  "word": "already",
+  "start": 39.528,
+  "end": 40.01
+ },
+ {
+  "word": "there",
+  "start": 40.01,
+  "end": 40.355
+ },
+ {
+  "word": "scraping",
+  "start": 40.355,
+  "end": 40.907
+ },
+ {
+  "word": "and",
+  "start": 40.907,
+  "end": 41.114
+ },
+ {
+  "word": "measuring",
+  "start": 41.114,
+  "end": 41.734
+ },
+ {
+  "word": "which",
+  "start": 41.734,
+  "end": 42.079
+ },
+ {
+  "word": "looked",
+  "start": 42.079,
+  "end": 42.493
+ },
+ {
+  "word": "exactly",
+  "start": 42.493,
+  "end": 42.976
+ },
+ {
+  "word": "like",
+  "start": 42.976,
+  "end": 43.252
+ },
+ {
+  "word": "the",
+  "start": 43.252,
+  "end": 43.459
+ },
+ {
+  "word": "start",
+  "start": 43.459,
+  "end": 43.803
+ },
+ {
+  "word": "of",
+  "start": 43.803,
+  "end": 43.941
+ },
+ {
+  "word": "a",
+  "start": 43.941,
+  "end": 44.01
+ },
+ {
+  "word": "demolition",
+  "start": 44.01,
+  "end": 44.7
+ },
+ {
+  "word": "One",
+  "start": 44.7,
+  "end": 44.958
+ },
+ {
+  "word": "dealer",
+  "start": 44.958,
+  "end": 45.473
+ },
+ {
+  "word": "Andr",
+  "start": 45.473,
+  "end": 45.816
+ },
+ {
+  "word": "Poisson",
+  "start": 45.816,
+  "end": 46.418
+ },
+ {
+  "word": "wanted",
+  "start": 46.418,
+  "end": 46.933
+ },
+ {
+  "word": "in",
+  "start": 46.933,
+  "end": 47.105
+ },
+ {
+  "word": "so",
+  "start": 47.105,
+  "end": 47.276
+ },
+ {
+  "word": "badly",
+  "start": 47.276,
+  "end": 47.706
+ },
+ {
+  "word": "that",
+  "start": 47.706,
+  "end": 48.049
+ },
+ {
+  "word": "he",
+  "start": 48.049,
+  "end": 48.221
+ },
+ {
+  "word": "paid",
+  "start": 48.221,
+  "end": 48.565
+ },
+ {
+  "word": "a",
+  "start": 48.565,
+  "end": 48.651
+ },
+ {
+  "word": "bribe",
+  "start": 48.651,
+  "end": 49.08
+ },
+ {
+  "word": "to",
+  "start": 49.08,
+  "end": 49.252
+ },
+ {
+  "word": "win",
+  "start": 49.252,
+  "end": 49.509
+ },
+ {
+  "word": "the",
+  "start": 49.509,
+  "end": 49.767
+ },
+ {
+  "word": "deal",
+  "start": 49.767,
+  "end": 50.111
+ },
+ {
+  "word": "then",
+  "start": 50.111,
+  "end": 50.454
+ },
+ {
+  "word": "paid",
+  "start": 50.454,
+  "end": 50.798
+ },
+ {
+  "word": "the",
+  "start": 50.798,
+  "end": 51.055
+ },
+ {
+  "word": "price",
+  "start": 51.055,
+  "end": 51.485
+ },
+ {
+  "word": "in",
+  "start": 51.485,
+  "end": 51.656
+ },
+ {
+  "word": "cash",
+  "start": 51.656,
+  "end": 52.0
+ },
+ {
+  "word": "Luckily",
+  "start": 52.0,
+  "end": 52.522
+ },
+ {
+  "word": "for",
+  "start": 52.522,
+  "end": 52.745
+ },
+ {
+  "word": "Lustig",
+  "start": 52.745,
+  "end": 53.193
+ },
+ {
+  "word": "Poisson",
+  "start": 53.193,
+  "end": 53.715
+ },
+ {
+  "word": "was",
+  "start": 53.715,
+  "end": 53.938
+ },
+ {
+  "word": "too",
+  "start": 53.938,
+  "end": 54.162
+ },
+ {
+  "word": "embarrassed",
+  "start": 54.162,
+  "end": 54.982
+ },
+ {
+  "word": "to",
+  "start": 54.982,
+  "end": 55.131
+ },
+ {
+  "word": "go",
+  "start": 55.131,
+  "end": 55.28
+ },
+ {
+  "word": "to",
+  "start": 55.28,
+  "end": 55.429
+ },
+ {
+  "word": "the",
+  "start": 55.429,
+  "end": 55.653
+ },
+ {
+  "word": "police",
+  "start": 55.653,
+  "end": 56.1
+ },
+ {
+  "word": "Unluckily",
+  "start": 56.1,
+  "end": 56.878
+ },
+ {
+  "word": "for",
+  "start": 56.878,
+  "end": 57.138
+ },
+ {
+  "word": "Paris",
+  "start": 57.138,
+  "end": 57.57
+ },
+ {
+  "word": "Lustig",
+  "start": 57.57,
+  "end": 58.089
+ },
+ {
+  "word": "wasn't",
+  "start": 58.089,
+  "end": 58.608
+ },
+ {
+  "word": "finished",
+  "start": 58.608,
+  "end": 59.3
+ },
+ {
+  "word": "And",
+  "start": 59.3,
+  "end": 59.541
+ },
+ {
+  "word": "the",
+  "start": 59.541,
+  "end": 59.783
+ },
+ {
+  "word": "lie",
+  "start": 59.783,
+  "end": 60.024
+ },
+ {
+  "word": "only",
+  "start": 60.024,
+  "end": 60.346
+ },
+ {
+  "word": "worked",
+  "start": 60.346,
+  "end": 60.829
+ },
+ {
+  "word": "because",
+  "start": 60.829,
+  "end": 61.393
+ },
+ {
+  "word": "it",
+  "start": 61.393,
+  "end": 61.554
+ },
+ {
+  "word": "was",
+  "start": 61.554,
+  "end": 61.795
+ },
+ {
+  "word": "almost",
+  "start": 61.795,
+  "end": 62.278
+ },
+ {
+  "word": "true",
+  "start": 62.278,
+  "end": 62.6
+ },
+ {
+  "word": "The",
+  "start": 62.6,
+  "end": 62.842
+ },
+ {
+  "word": "tower",
+  "start": 62.842,
+  "end": 63.246
+ },
+ {
+  "word": "was",
+  "start": 63.246,
+  "end": 63.488
+ },
+ {
+  "word": "built",
+  "start": 63.488,
+  "end": 63.892
+ },
+ {
+  "word": "to",
+  "start": 63.892,
+  "end": 64.053
+ },
+ {
+  "word": "be",
+  "start": 64.053,
+  "end": 64.214
+ },
+ {
+  "word": "temporary",
+  "start": 64.214,
+  "end": 64.941
+ },
+ {
+  "word": "it",
+  "start": 64.941,
+  "end": 65.102
+ },
+ {
+  "word": "was",
+  "start": 65.102,
+  "end": 65.345
+ },
+ {
+  "word": "saved",
+  "start": 65.345,
+  "end": 65.748
+ },
+ {
+  "word": "in",
+  "start": 65.748,
+  "end": 65.91
+ },
+ {
+  "word": "1909",
+  "start": 65.91,
+  "end": 66.233
+ },
+ {
+  "word": "only",
+  "start": 66.233,
+  "end": 66.555
+ },
+ {
+  "word": "because",
+  "start": 66.555,
+  "end": 67.12
+ },
+ {
+  "word": "it",
+  "start": 67.12,
+  "end": 67.282
+ },
+ {
+  "word": "made",
+  "start": 67.282,
+  "end": 67.605
+ },
+ {
+  "word": "a",
+  "start": 67.605,
+  "end": 67.686
+ },
+ {
+  "word": "very",
+  "start": 67.686,
+  "end": 68.008
+ },
+ {
+  "word": "good",
+  "start": 68.008,
+  "end": 68.331
+ },
+ {
+  "word": "radio",
+  "start": 68.331,
+  "end": 68.735
+ },
+ {
+  "word": "antenna",
+  "start": 68.735,
+  "end": 69.3
+ },
+ {
+  "word": "It's",
+  "start": 69.3,
+  "end": 69.579
+ },
+ {
+  "word": "the",
+  "start": 69.579,
+  "end": 69.787
+ },
+ {
+  "word": "man",
+  "start": 69.787,
+  "end": 69.996
+ },
+ {
+  "word": "in",
+  "start": 69.996,
+  "end": 70.136
+ },
+ {
+  "word": "a",
+  "start": 70.136,
+  "end": 70.205
+ },
+ {
+  "word": "car",
+  "start": 70.205,
+  "end": 70.414
+ },
+ {
+  "word": "park",
+  "start": 70.414,
+  "end": 70.693
+ },
+ {
+  "word": "with",
+  "start": 70.693,
+  "end": 70.971
+ },
+ {
+  "word": "a",
+  "start": 70.971,
+  "end": 71.041
+ },
+ {
+  "word": "brand",
+  "start": 71.041,
+  "end": 71.389
+ },
+ {
+  "word": "new",
+  "start": 71.389,
+  "end": 71.598
+ },
+ {
+  "word": "phone",
+  "start": 71.598,
+  "end": 71.946
+ },
+ {
+  "word": "at",
+  "start": 71.946,
+  "end": 72.086
+ },
+ {
+  "word": "a",
+  "start": 72.086,
+  "end": 72.155
+ },
+ {
+  "word": "tenth",
+  "start": 72.155,
+  "end": 72.504
+ },
+ {
+  "word": "of",
+  "start": 72.504,
+  "end": 72.643
+ },
+ {
+  "word": "the",
+  "start": 72.643,
+  "end": 72.852
+ },
+ {
+  "word": "price",
+  "start": 72.852,
+  "end": 73.2
+ },
+ {
+  "word": "You",
+  "start": 73.2,
+  "end": 73.397
+ },
+ {
+  "word": "buy",
+  "start": 73.397,
+  "end": 73.595
+ },
+ {
+  "word": "it",
+  "start": 73.595,
+  "end": 73.727
+ },
+ {
+  "word": "and",
+  "start": 73.727,
+  "end": 73.924
+ },
+ {
+  "word": "you",
+  "start": 73.924,
+  "end": 74.122
+ },
+ {
+  "word": "can't",
+  "start": 74.122,
+  "end": 74.451
+ },
+ {
+  "word": "go",
+  "start": 74.451,
+  "end": 74.582
+ },
+ {
+  "word": "to",
+  "start": 74.582,
+  "end": 74.714
+ },
+ {
+  "word": "the",
+  "start": 74.714,
+  "end": 74.911
+ },
+ {
+  "word": "police",
+  "start": 74.911,
+  "end": 75.306
+ },
+ {
+  "word": "because",
+  "start": 75.306,
+  "end": 75.767
+ },
+ {
+  "word": "the",
+  "start": 75.767,
+  "end": 75.965
+ },
+ {
+  "word": "first",
+  "start": 75.965,
+  "end": 76.294
+ },
+ {
+  "word": "thing",
+  "start": 76.294,
+  "end": 76.623
+ },
+ {
+  "word": "they'd",
+  "start": 76.623,
+  "end": 77.018
+ },
+ {
+  "word": "ask",
+  "start": 77.018,
+  "end": 77.215
+ },
+ {
+  "word": "is",
+  "start": 77.215,
+  "end": 77.347
+ },
+ {
+  "word": "why",
+  "start": 77.347,
+  "end": 77.544
+ },
+ {
+  "word": "you",
+  "start": 77.544,
+  "end": 77.742
+ },
+ {
+  "word": "believed",
+  "start": 77.742,
+  "end": 78.268
+ },
+ {
+  "word": "it",
+  "start": 78.268,
+  "end": 78.4
+ },
+ {
+  "word": "A",
+  "start": 78.4,
+  "end": 78.483
+ },
+ {
+  "word": "con",
+  "start": 78.483,
+  "end": 78.733
+ },
+ {
+  "word": "doesn't",
+  "start": 78.733,
+  "end": 79.317
+ },
+ {
+  "word": "take",
+  "start": 79.317,
+  "end": 79.65
+ },
+ {
+  "word": "your",
+  "start": 79.65,
+  "end": 79.983
+ },
+ {
+  "word": "money",
+  "start": 79.983,
+  "end": 80.4
+ },
+ {
+  "word": "It",
+  "start": 80.4,
+  "end": 80.589
+ },
+ {
+  "word": "lets",
+  "start": 80.589,
+  "end": 80.968
+ },
+ {
+  "word": "you",
+  "start": 80.968,
+  "end": 81.253
+ },
+ {
+  "word": "hand",
+  "start": 81.253,
+  "end": 81.632
+ },
+ {
+  "word": "it",
+  "start": 81.632,
+  "end": 81.821
+ },
+ {
+  "word": "over",
+  "start": 81.821,
+  "end": 82.2
+ },
+ {
+  "word": "Six",
+  "start": 82.2,
+  "end": 82.413
+ },
+ {
+  "word": "months",
+  "start": 82.413,
+  "end": 82.838
+ },
+ {
+  "word": "later",
+  "start": 82.838,
+  "end": 83.192
+ },
+ {
+  "word": "Lustig",
+  "start": 83.192,
+  "end": 83.617
+ },
+ {
+  "word": "was",
+  "start": 83.617,
+  "end": 83.829
+ },
+ {
+  "word": "back",
+  "start": 83.829,
+  "end": 84.112
+ },
+ {
+  "word": "with",
+  "start": 84.112,
+  "end": 84.396
+ },
+ {
+  "word": "the",
+  "start": 84.396,
+  "end": 84.608
+ },
+ {
+  "word": "same",
+  "start": 84.608,
+  "end": 84.892
+ },
+ {
+  "word": "letterhead",
+  "start": 84.892,
+  "end": 85.6
+ },
+ {
+  "word": "This",
+  "start": 85.6,
+  "end": 85.9
+ },
+ {
+  "word": "time",
+  "start": 85.9,
+  "end": 86.2
+ },
+ {
+  "word": "one",
+  "start": 86.2,
+  "end": 86.425
+ },
+ {
+  "word": "dealer",
+  "start": 86.425,
+  "end": 86.875
+ },
+ {
+  "word": "went",
+  "start": 86.875,
+  "end": 87.175
+ },
+ {
+  "word": "to",
+  "start": 87.175,
+  "end": 87.325
+ },
+ {
+  "word": "the",
+  "start": 87.325,
+  "end": 87.55
+ },
+ {
+  "word": "police",
+  "start": 87.55,
+  "end": 88.0
+ },
+ {
+  "word": "The",
+  "start": 88.0,
+  "end": 88.221
+ },
+ {
+  "word": "first",
+  "start": 88.221,
+  "end": 88.589
+ },
+ {
+  "word": "one",
+  "start": 88.589,
+  "end": 88.811
+ },
+ {
+  "word": "never",
+  "start": 88.811,
+  "end": 89.179
+ },
+ {
+  "word": "did",
+  "start": 89.179,
+  "end": 89.4
+ },
+ {
+  "word": "so",
+  "start": 89.4,
+  "end": 89.547
+ },
+ {
+  "word": "Paris",
+  "start": 89.547,
+  "end": 89.916
+ },
+ {
+  "word": "never",
+  "start": 89.916,
+  "end": 90.284
+ },
+ {
+  "word": "knew",
+  "start": 90.284,
+  "end": 90.579
+ },
+ {
+  "word": "its",
+  "start": 90.579,
+  "end": 90.8
+ },
+ {
+  "word": "own",
+  "start": 90.8,
+  "end": 91.021
+ },
+ {
+  "word": "tower",
+  "start": 91.021,
+  "end": 91.389
+ },
+ {
+  "word": "had",
+  "start": 91.389,
+  "end": 91.611
+ },
+ {
+  "word": "been",
+  "start": 91.611,
+  "end": 91.905
+ },
+ {
+  "word": "sold",
+  "start": 91.905,
+  "end": 92.2
+ }
+]
