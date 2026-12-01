@@ -36,25 +36,11 @@ jobs:
         run: npm ci --ignore-scripts --no-audit --no-fund
       - name: Ensure Chrome
         run: npx remotion browser ensure
-      - name: Render stills (via the real render path)
-        env:
-          PROPS: ${{ inputs.props }}
+      - name: Render stills
         run: |
           set -e
           mkdir -p out
-          npm i --no-audit --no-fund ffmpeg-static >/dev/null 2>&1
-          FF=$(node -p "require('ffmpeg-static')")
-          IFS=',' read -ra F <<< "${{ inputs.frames }}"
-          EXTRA=()
-          if [ -n "$PROPS" ]; then EXTRA=(--props="$PROPS"); fi
-          for f in "${F[@]}"; do
-            echo "frame $f"
-            npx remotion render src/index.ts "${{ inputs.comp }}" "out/s-$f.mp4" \
-              --frames="$f-$((f+1))" --codec h264 --crf 20 --scale=${{ inputs.scale }} \
-              --timeout=300000 --gl=swangle --log=error "${EXTRA[@]}"
-            "$FF" -y -v error -i "out/s-$f.mp4" -frames:v 1 -vf "scale=540:-1" "out/f-$f.jpg"
-            rm -f "out/s-$f.mp4"
-          done
+          node scripts/eiffel-stills.mjs "${{ inputs.comp }}" "out/f-" "${{ inputs.frames }}" "${{ inputs.scale }}"
       - name: Upload stills
         uses: actions/upload-artifact@v4
         with:
