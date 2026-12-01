@@ -1,0 +1,51 @@
+name: Stills (Eiffel)
+
+# Look-check frames, rendered on a GitHub runner (never on the laptop).
+# Dispatch it, then download the `stills` artifact.
+
+on:
+  workflow_dispatch:
+    inputs:
+      frames:
+        description: 'Comma-separated frame numbers'
+        default: '150,1400'
+      scale:
+        description: 'Render scale (0.5 = 540x960)'
+        default: '0.5'
+      comp:
+        description: 'Composition id'
+        default: 'EiffelShort'
+
+permissions:
+  contents: read
+
+jobs:
+  stills:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install deps
+        run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Ensure Chrome
+        run: npx remotion browser ensure
+      - name: Render stills
+        run: |
+          mkdir -p out
+          IFS=',' read -ra F <<< "${{ inputs.frames }}"
+          for f in "${F[@]}"; do
+            echo "frame $f"
+            npx remotion still src/index.ts "${{ inputs.comp }}" "out/f-$f.jpg" \
+              --frame="$f" --scale=${{ inputs.scale }} --gl=swangle --log=error --overwrite
+          done
+      - name: Upload stills
+        uses: actions/upload-artifact@v4
+        with:
+          name: stills
+          path: out/*.jpg
+          if-no-files-found: error
+          retention-days: 14
