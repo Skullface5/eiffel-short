@@ -325,8 +325,8 @@ export class World {
       o.position.set(...fg.pos); o.rotation.y = fg.yaw ?? 0; o.visible = false;
       this.fgs.push({ o, a: fg.a, b: fg.b }); R.add(o);
     }
-    // ---- the hero: the Eiffel Tower on the far bank ----
-    if ((getInputProps() as { tower?: boolean }).tower !== false) buildEiffelTower(R, new THREE.Vector3(0, D0, 212), 140);
+    // ---- the hero: the Eiffel Tower on the far bank (TEMP disabled for diagnosis) ----
+    // buildEiffelTower(R, new THREE.Vector3(0, D0, 212), 140);
   }
 
   /** camera-relative sun, frozen per shot: the shot's mean view direction turned by az toward screen right, lifted by el */

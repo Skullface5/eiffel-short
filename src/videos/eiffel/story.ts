@@ -3,7 +3,7 @@
 // reference study: continuous slow push-ins; symmetric ease-in-out moves ~23 f (10 in / 10 out), peak ~15 px/f at 720p;
 // big reframes are cuts; impacts are 7-frame kicks that flip sign every frame; no hand-held float.
 export const FPS = 30;
-export const TOTAL = 2789; // 92.967 s: the user's ElevenLabs take is 92.96 s (mux guard needs < 0.30 s diff)
+export const TOTAL = 2025; // TEMP: diagnosis — restore 2789 after
 export const D0 = 6.0; // bank top + deck height (m)
 export const HALF = 27; // towers at z = +-27, span 54 m
 export const FILES = [-1.65, -0.55, 0.55, 1.65];
