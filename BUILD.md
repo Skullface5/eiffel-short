@@ -94,4 +94,16 @@ cartoon-short-test is the WRONG environment (R3F 8) — do not build there.
 ## Log
 - 12-02 00:0x — found ~/angers-short (proven copy of the skill), cloned to eiffel-short, wired comp +
   VO + words, added tower.ts, wrote the Actions workflow + progress.sh, started npm ci.
+- 12-02 01:0x — BLOCKER: on GitHub runners the 3D scene renders BLANK (flat #cfe3f2, the composition's
+  own AbsoluteFill background) for both `remotion still` and `remotion render`. Ruled out by A/B:
+  the tower (inputProps tower:false -> still blank), the post chain (post:{ink:false,...} -> still blank),
+  and software-WebGL (gl:"angle" + flags {"enable-unsafe-swiftshader":true} -> still blank; the log
+  shows ReadPixels and "still 150 2.8s", so WebGL DOES initialise and R3F DOES render a frame).
+  No JS errors in the browser console.
+  => NEXT: A/B the UNTOUCHED angers-short repo on today's runners (its out/final.mp4 is from 12-01 and is
+  a correct scene). If angers is also blank now -> the runner/Chrome changed and the fix is render
+  settings (drive chunks through the API with explicit chromiumOptions, or pin an older browser);
+  if angers renders -> the difference is project config (deps/lock: @remotion/bundler+renderer were
+  added to package.json) and to be bisected.
+  Commit history on the repo has every step (Skullface5/eiffel-short, branch master).
 
